@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     alias: {
-      hush: path.resolve(__dirname, '../src/index.ts'),
+      hush: path.resolve(__dirname, './hush-web-entry.ts'),
       'react-native': path.resolve(__dirname, './react-native-stub.ts'),
     },
   },
